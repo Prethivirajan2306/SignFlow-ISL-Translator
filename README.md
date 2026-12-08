@@ -1,3 +1,4 @@
+
 # 🤟 ISL (Indian Sign Language) Translator
 
 A real-time Indian Sign Language recognition system that uses computer vision and machine learning to translate hand gestures into text and speech. This project supports 5 basic ISL gestures and provides both command-line and GUI interfaces for gesture recognition.
@@ -495,3 +496,7 @@ MIT License - Feel free to use, modify, and distribute!
 [![GitHub Issues](https://img.shields.io/github/issues/your-username/isl_translator)](https://github.com/your-username/isl_translator/issues)
 
 </div>
+=======
+# SignFlow-ISL-Translator
+Real-Time Indian Sign Language Translator using Deep Learning
+
